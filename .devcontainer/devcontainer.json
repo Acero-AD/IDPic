@@ -1,0 +1,43 @@
+{
+	"name": "Ruby on Rails",
+	"build": {
+		"dockerfile": "Dockerfile",
+		"context": ".."
+	},
+
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"rebornix.Ruby",
+				"Shopify.ruby-lsp",
+				"KoichiSasada.vscode-rdbg",
+				"bradlc.vscode-tailwindcss",
+				"esbenp.prettier-vscode"
+			],
+			"settings": {
+				"ruby.useLanguageServer": true,
+				"ruby.lint": {
+					"rubocop": true
+				},
+				"editor.formatOnSave": true,
+				"editor.defaultFormatter": "esbenp.prettier-vscode",
+				"[ruby]": {
+					"editor.defaultFormatter": "Shopify.ruby-lsp"
+				}
+			}
+		}
+	},
+
+	"postCreateCommand": "bundle install",
+	
+	"forwardPorts": [3000],
+	
+	"portsAttributes": {
+		"3000": {
+			"label": "Rails Server",
+			"onAutoForward": "notify"
+		}
+	},
+
+	"remoteUser": "root"
+}
