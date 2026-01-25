@@ -28,8 +28,14 @@
 		}
 	},
 
+	"mounts": [
+		"source=${localEnv:HOME}/.gitconfig,target=/root/.gitconfig,type=bind,consistency=cached",
+		"source=${localEnv:HOME}/.ssh,target=/root/.ssh,type=bind,consistency=cached",
+		"source=${localEnv:HOME}/.config/claude,target=/root/.config/claude,type=bind,consistency=cached"
+	],
+
 	"postCreateCommand": "bundle install",
-	
+
 	"forwardPorts": [3000],
 	
 	"portsAttributes": {
