@@ -1,7 +1,7 @@
 {
 	"name": "Ruby on Rails",
 	"build": {
-		"dockerfile": "Dockerfile",
+		"dockerfile": "../Dockerfile-development",
 		"context": ".."
 	},
 

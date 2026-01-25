@@ -4,14 +4,14 @@ services:
   app:
     build:
       context: .
-      dockerfile: .devcontainer/Dockerfile
+      dockerfile: Dockerfile-development
     volumes:
       - .:/workspace
       - bundle_cache:/usr/local/bundle
     ports:
       - "3000:3000"
     working_dir: /workspace
-    command: bash -c "bundle install && rails server -b 0.0.0.0"
+    command: bash -c "bundle install && bin/rails server -b 0.0.0.0"
     environment:
       - RAILS_ENV=development
     stdin_open: true
