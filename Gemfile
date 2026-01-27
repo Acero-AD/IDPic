@@ -33,7 +33,7 @@ gem "sqlite3", "~> 2.0"
 # gem "bcrypt", "~> 3.1.7"
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
-gem "tzinfo-data", platforms: [:mingw, :mswin, :x64_mingw, :jruby]
+gem "tzinfo-data", platforms: [:windows, :jruby]
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
@@ -44,7 +44,9 @@ gem "tzinfo-data", platforms: [:mingw, :mswin, :x64_mingw, :jruby]
 # Use the Tailwind CSS framework [https://tailwindcss.com]
 gem "tailwindcss-rails"
 
-gem 'vite_rails', '~> 3.0'
+gem "vite_rails", "~> 3.0"
+
+gem "dotenv-rails"
 
 
 group :development, :test do
@@ -57,7 +59,6 @@ group :development, :test do
   gem "rubocop-rails"
   gem "rubocop-performance"
   gem "rubocop-rspec"
-  gem "factory_bot_rails"
   gem "rspec-rails"
 end
 
