@@ -1,0 +1,1526 @@
+{
+  "version": "2.6",
+  "children": [
+    {
+      "type": "frame",
+      "id": "MRJb9",
+      "x": 0,
+      "y": 847,
+      "name": "Design System",
+      "width": 1400,
+      "fill": "$--bg-primary",
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        {
+          "type": "frame",
+          "id": "Ya67E",
+          "name": "dsHeader",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "children": [
+            {
+              "type": "text",
+              "id": "VWqIe",
+              "name": "dsTitle",
+              "fill": "$--text-primary",
+              "content": "IDPic Design System",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "xyKxn",
+              "name": "dsSubtitle",
+              "fill": "$--text-tertiary",
+              "content": "Components and variables for the ID Photo Generator app",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Ut57p",
+          "name": "colorSection",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "P6kvU",
+              "name": "colorTitle",
+              "fill": "$--text-primary",
+              "content": "Colors",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "66xHG",
+              "name": "colorGrid",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PyPkx",
+                  "name": "bgPrimaryColor",
+                  "width": 120,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "G0W9x",
+                      "name": "bgPrimarySwatch",
+                      "width": "fill_container",
+                      "height": 80,
+                      "fill": "$--bg-primary",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$--border"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "a2MLu",
+                      "name": "bgPrimaryLabel",
+                      "fill": "$--text-secondary",
+                      "content": "BG Primary",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bMeRG",
+                      "name": "bgPrimaryValue",
+                      "fill": "$--text-muted",
+                      "content": "#0A0F1C",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Skhho",
+                  "name": "bgSurfaceColor",
+                  "width": 120,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "uIkrg",
+                      "name": "bgSurfaceSwatch",
+                      "width": "fill_container",
+                      "height": 80,
+                      "fill": "$--bg-surface",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$--border"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "yOjJ0",
+                      "name": "bgSurfaceLabel",
+                      "fill": "$--text-secondary",
+                      "content": "BG Surface",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "R63zQ",
+                      "name": "bgSurfaceValue",
+                      "fill": "$--text-muted",
+                      "content": "#1E293B",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "992dB",
+                  "name": "accentColor",
+                  "width": 120,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zti0v",
+                      "name": "accentSwatch",
+                      "width": "fill_container",
+                      "height": 80,
+                      "fill": "$--accent",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "0H8Zc",
+                      "name": "accentLabel",
+                      "fill": "$--text-secondary",
+                      "content": "Accent",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1wbSJ",
+                      "name": "accentValue",
+                      "fill": "$--text-muted",
+                      "content": "#22D3EE",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "4jvIl",
+                  "name": "textPrimaryColor",
+                  "width": 120,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WYldg",
+                      "name": "textPrimarySwatch",
+                      "width": "fill_container",
+                      "height": 80,
+                      "fill": "$--text-primary",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "AC8nO",
+                      "name": "textPrimaryLabel",
+                      "fill": "$--text-secondary",
+                      "content": "Text Primary",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "zquUK",
+                      "name": "textPrimaryValue",
+                      "fill": "$--text-muted",
+                      "content": "#FFFFFF",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WJMpB",
+                  "name": "textSecondaryColor",
+                  "width": 120,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NBABW",
+                      "name": "textSecondarySwatch",
+                      "width": "fill_container",
+                      "height": 80,
+                      "fill": "$--text-secondary",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "evZ68",
+                      "name": "textSecondaryLabel",
+                      "fill": "$--text-secondary",
+                      "content": "Text Secondary",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gXO4n",
+                      "name": "textSecondaryValue",
+                      "fill": "$--text-muted",
+                      "content": "#94A3B8",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "7vnna",
+          "name": "buttonSection",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "JQn46",
+              "name": "buttonTitle",
+              "fill": "$--text-primary",
+              "content": "Buttons",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "HFaIz",
+              "name": "buttonGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bliOX",
+                  "name": "Button/Primary",
+                  "reusable": true,
+                  "fill": "$--accent",
+                  "cornerRadius": 8,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "jajOl",
+                      "name": "btnPrimaryIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "check",
+                      "iconFontFamily": "lucide",
+                      "fill": "#0A0F1C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JHRZt",
+                      "name": "btnPrimaryText",
+                      "fill": "#0A0F1C",
+                      "content": "Primary Button",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zVbUs",
+                  "name": "Button/Secondary",
+                  "reusable": true,
+                  "fill": "$--bg-surface",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$--accent"
+                  },
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "wUiff",
+                      "name": "btnSecondaryIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "download",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ttaqI",
+                      "name": "btnSecondaryText",
+                      "fill": "$--accent",
+                      "content": "Secondary Button",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UdWqg",
+                  "name": "Button/Ghost",
+                  "reusable": true,
+                  "cornerRadius": 8,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "mgtIt",
+                      "name": "btnGhostIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "x",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OaKLI",
+                      "name": "btnGhostText",
+                      "fill": "$--text-secondary",
+                      "content": "Ghost Button",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "T3ttA",
+          "name": "inputSection",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "CmqIQ",
+              "name": "inputTitle",
+              "fill": "$--text-primary",
+              "content": "Input Fields",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "T2JvH",
+              "name": "inputGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Zurnl",
+                  "name": "Input/Text",
+                  "reusable": true,
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "0S4Hp",
+                      "name": "inputLabel",
+                      "fill": "$--text-secondary",
+                      "content": "Label",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EtyRj",
+                      "name": "inputBox",
+                      "width": "fill_container",
+                      "fill": "$--bg-surface",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$--border"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "QBrOC",
+                          "name": "inputIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "mail",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-muted"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Slft2",
+                          "name": "inputText",
+                          "fill": "$--text-muted",
+                          "content": "Enter your email...",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z70nO",
+                  "name": "Input/Filled",
+                  "reusable": true,
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "i05C1",
+                      "name": "inputLabelFilled",
+                      "fill": "$--text-secondary",
+                      "content": "Email",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Evhd5",
+                      "name": "inputBoxFilled",
+                      "width": "fill_container",
+                      "fill": "$--bg-surface",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$--accent"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "6XBAW",
+                          "name": "inputIconFilled",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "mail",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--accent"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bdQ2v",
+                          "name": "inputTextFilled",
+                          "fill": "$--text-primary",
+                          "content": "user@example.com",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "XYDqN",
+          "name": "cardSection",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "1UJ4Q",
+              "name": "cardTitle",
+              "fill": "$--text-primary",
+              "content": "Cards",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "QWacV",
+              "name": "cardGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xR9Cg",
+                  "name": "Card/PhotoPreview",
+                  "reusable": true,
+                  "width": 180,
+                  "fill": "$--bg-surface",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jQ9S8",
+                      "name": "photoPreview",
+                      "width": "fill_container",
+                      "height": 140,
+                      "fill": "$--bg-inset",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "4fPhh",
+                          "name": "photoIcon",
+                          "width": 48,
+                          "height": 48,
+                          "iconFontName": "user",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "OSXjb",
+                      "name": "photoLabel",
+                      "fill": "$--text-secondary",
+                      "content": "Format Name",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CdyYC",
+                      "name": "photoSize",
+                      "fill": "$--text-muted",
+                      "content": "00×00mm",
+                      "textAlign": "center",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8c1az",
+                  "name": "Card/Info",
+                  "reusable": true,
+                  "width": 280,
+                  "fill": "$--bg-surface",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pBRoS",
+                      "name": "infoHeader",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "1RBQh",
+                          "name": "infoIconBox",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "$--accent",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "XM9j5",
+                              "name": "infoIcon",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "info",
+                              "iconFontFamily": "lucide",
+                              "fill": "#0A0F1C"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "uD2lw",
+                          "name": "infoTitleText",
+                          "fill": "$--text-primary",
+                          "content": "Card Title",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "y2rRr",
+                      "name": "infoDescription",
+                      "fill": "$--text-tertiary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "This is a card description with information about a feature or item.",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "7t9fd",
+          "name": "iconBtnSection",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "kT8nF",
+              "name": "iconBtnTitle",
+              "fill": "$--text-primary",
+              "content": "Icon Buttons",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "PyFHC",
+              "name": "iconBtnGrid",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hJj6R",
+                  "name": "IconButton/Primary",
+                  "reusable": true,
+                  "width": 40,
+                  "height": 40,
+                  "fill": "$--accent",
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "7BIRp",
+                      "name": "iconBtnPrimaryIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "heart",
+                      "iconFontFamily": "lucide",
+                      "fill": "#0A0F1C"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OErM4",
+                  "name": "IconButton/Secondary",
+                  "reusable": true,
+                  "width": 40,
+                  "height": 40,
+                  "fill": "$--bg-surface",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$--accent"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "SaFWF",
+                      "name": "iconBtnSecondaryIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "share-2",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--accent"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hn02q",
+                  "name": "IconButton/Ghost",
+                  "reusable": true,
+                  "width": 40,
+                  "height": 40,
+                  "cornerRadius": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "F2acB",
+                      "name": "iconBtnGhostIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "settings",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-secondary"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "6bO9S",
+          "name": "typographySection",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "RozIA",
+              "name": "typographyTitle",
+              "fill": "$--text-primary",
+              "content": "Typography",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "qlwlT",
+              "name": "typoGrid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wO6sW",
+                  "name": "typoH1",
+                  "fill": "$--text-primary",
+                  "content": "Heading 1 - Inter 32px Bold",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "vkF13",
+                  "name": "typoH2",
+                  "fill": "$--text-primary",
+                  "content": "Heading 2 - Inter 24px Semibold",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "nwp0v",
+                  "name": "typoBody",
+                  "fill": "$--text-secondary",
+                  "content": "Body - Inter 14px Regular",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "1r00l",
+                  "name": "typoCode",
+                  "fill": "$--accent",
+                  "content": "Code - JetBrains Mono 12px Medium",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "IDPic App",
+      "clip": true,
+      "width": 1200,
+      "height": 700,
+      "fill": "$--bg-primary",
+      "children": [
+        {
+          "type": "frame",
+          "id": "2yYXp",
+          "name": "Sidebar",
+          "width": 240,
+          "height": "fill_container",
+          "fill": "$--bg-surface",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "zZ6kJ",
+              "name": "Logo Section",
+              "width": "fill_container",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VOKR6",
+                  "name": "logoIcon",
+                  "width": 40,
+                  "height": 40,
+                  "fill": "$--accent",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "text",
+                  "id": "6fUlD",
+                  "name": "logoText",
+                  "fill": "$--text-primary",
+                  "content": "IDPic",
+                  "fontFamily": "$--font-primary",
+                  "fontSize": 24,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "n8Gdt",
+              "name": "spacer",
+              "width": "fill_container",
+              "height": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "Ndcby",
+              "name": "Links Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Ubhu5",
+                  "name": "githubLink",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "ABwy7",
+                      "name": "githubIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "github",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "4hJWn",
+                      "name": "githubText",
+                      "fill": "$--text-secondary",
+                      "content": "GitHub",
+                      "fontFamily": "$--font-primary",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pmUMg",
+                  "name": "linkedinLink",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "nuBt2",
+                      "name": "linkedinIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "linkedin",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "h5dUc",
+                      "name": "linkedinText",
+                      "fill": "$--text-secondary",
+                      "content": "LinkedIn",
+                      "fontFamily": "$--font-primary",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9281M",
+          "name": "Main Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "$--bg-primary",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "sUNEw",
+              "name": "Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "H8FRU",
+                  "name": "headerTitle",
+                  "fill": "$--text-primary",
+                  "content": "ID Photo Generator",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "ffGGX",
+                  "name": "headerSubtitle",
+                  "fill": "$--text-tertiary",
+                  "content": "Upload your photo and generate professional ID pictures",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "acC4O",
+              "name": "Upload Section",
+              "width": "fill_container",
+              "height": 200,
+              "fill": "$--bg-surface",
+              "cornerRadius": 12,
+              "stroke": {
+                "align": "inside",
+                "thickness": 2,
+                "fill": "$--border"
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "je6tB",
+                  "name": "uploadIcon",
+                  "width": 48,
+                  "height": 48,
+                  "iconFontName": "upload",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-tertiary"
+                },
+                {
+                  "type": "text",
+                  "id": "XabSf",
+                  "name": "uploadText",
+                  "fill": "$--text-secondary",
+                  "content": "Drag and drop your photo here",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "j0JFf",
+                  "name": "uploadHint",
+                  "fill": "$--text-muted",
+                  "content": "or click to browse files",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "zxwCf",
+                  "name": "uploadButton",
+                  "fill": "$--accent",
+                  "cornerRadius": 8,
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "QwBLQ",
+                      "name": "uploadBtnIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "image-plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#0A0F1C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "7VmGg",
+                      "name": "uploadBtnText",
+                      "fill": "#0A0F1C",
+                      "content": "Choose Photo",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sJMj8",
+              "name": "Gallery Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wA1KW",
+                  "name": "galleryHeader",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pc9JL",
+                      "name": "galleryTitle",
+                      "fill": "$--text-primary",
+                      "content": "Generated Photos",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MPeUy",
+                      "name": "galleryCount",
+                      "fill": "$--accent",
+                      "content": "[4 formats]",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "57Il5",
+                  "name": "Gallery Grid",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oCbv6",
+                      "name": "Photo Card 1",
+                      "width": "fill_container",
+                      "fill": "$--bg-surface",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qNS2w",
+                          "name": "imgPlaceholder1",
+                          "width": "fill_container",
+                          "height": 140,
+                          "fill": "$--bg-inset",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "TpAC9",
+                              "name": "imgIcon1",
+                              "width": 48,
+                              "height": 48,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "apCxh",
+                          "name": "imgLabel1",
+                          "fill": "$--text-secondary",
+                          "content": "Passport",
+                          "textAlign": "center",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "9lDqC",
+                          "name": "imgSize1",
+                          "fill": "$--text-muted",
+                          "content": "35×45mm",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0Kpns",
+                      "name": "Photo Card 2",
+                      "width": "fill_container",
+                      "fill": "$--bg-surface",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tnBP4",
+                          "name": "imgPlaceholder2",
+                          "width": "fill_container",
+                          "height": 140,
+                          "fill": "$--bg-inset",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "LRifC",
+                              "name": "imgIcon2",
+                              "width": 48,
+                              "height": 48,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "aodt4",
+                          "name": "imgLabel2",
+                          "fill": "$--text-secondary",
+                          "content": "ID Card",
+                          "textAlign": "center",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qH3zp",
+                          "name": "imgSize2",
+                          "fill": "$--text-muted",
+                          "content": "26×32mm",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7HmpV",
+                      "name": "Photo Card 3",
+                      "width": "fill_container",
+                      "fill": "$--bg-surface",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zp2hv",
+                          "name": "imgPlaceholder3",
+                          "width": "fill_container",
+                          "height": 140,
+                          "fill": "$--bg-inset",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "LyxPW",
+                              "name": "imgIcon3",
+                              "width": 48,
+                              "height": 48,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "381l6",
+                          "name": "imgLabel3",
+                          "fill": "$--text-secondary",
+                          "content": "Visa Photo",
+                          "textAlign": "center",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "i3Tia",
+                          "name": "imgSize3",
+                          "fill": "$--text-muted",
+                          "content": "51×51mm",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Zf4vb",
+                      "name": "Photo Card 4",
+                      "width": "fill_container",
+                      "fill": "$--bg-surface",
+                      "cornerRadius": 12,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "iay9P",
+                          "name": "imgPlaceholder4",
+                          "width": "fill_container",
+                          "height": 140,
+                          "fill": "$--bg-inset",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "iwSLD",
+                              "name": "imgIcon4",
+                              "width": 48,
+                              "height": 48,
+                              "iconFontName": "user",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "LRoJ7",
+                          "name": "imgLabel4",
+                          "fill": "$--text-secondary",
+                          "content": "License",
+                          "textAlign": "center",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zI3Wl",
+                          "name": "imgSize4",
+                          "fill": "$--text-muted",
+                          "content": "25×30mm",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "id": "SEzu7",
+      "x": 0,
+      "y": -341,
+      "model": "claude-4.5-opus",
+      "width": 800,
+      "height": 219,
+      "content": "I want you to design the frame1 with the overall app. Use context for better understanding\n- It has a sidebar with a few links to github and my linkeding\n- Main area has an upload image part and under it a place to show 4 generated images"
+    },
+    {
+      "type": "context",
+      "id": "Pz3yz",
+      "x": -687.0641473769389,
+      "y": -359.273639454561,
+      "width": 501,
+      "height": 256,
+      "content": "IDPic is a web app built with Rails Hotwire and svelte.\n\nThe idea for the app is that you upload a picture of yourself and it will generate a few option of your self with the ID format so you can print them and there is no need for you to go to a photo both for it.\n\nSimple one page app where you can see upload the image section and under it the 4 options that the app generates for you.\n\nSimple minimalistic style."
+    }
+  ],
+  "variables": {
+    "--accent": {
+      "type": "color",
+      "value": "#22D3EE"
+    },
+    "--bg-inset": {
+      "type": "color",
+      "value": "#0F172A"
+    },
+    "--bg-primary": {
+      "type": "color",
+      "value": "#0A0F1C"
+    },
+    "--bg-surface": {
+      "type": "color",
+      "value": "#1E293B"
+    },
+    "--border": {
+      "type": "color",
+      "value": "#0F172A"
+    },
+    "--font-mono": {
+      "type": "string",
+      "value": "JetBrains Mono"
+    },
+    "--font-primary": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "--text-muted": {
+      "type": "color",
+      "value": "#475569"
+    },
+    "--text-primary": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--text-secondary": {
+      "type": "color",
+      "value": "#94A3B8"
+    },
+    "--text-tertiary": {
+      "type": "color",
+      "value": "#64748B"
+    }
+  }
+}
