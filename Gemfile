@@ -44,7 +44,7 @@ gem "tzinfo-data", platforms: [:windows, :jruby]
 # Use the Tailwind CSS framework [https://tailwindcss.com]
 gem "tailwindcss-rails"
 
-gem "vite_rails", "~> 3.0"
+gem "vite_rails", "~> 3.10"
 
 gem "dotenv-rails"
 
